@@ -41,6 +41,7 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+- Implementing Soft-Decision Decoding Algorithms for Staircase Codes
 
 # 🎖 Honors and Awards
 - *2022-2023* Huatai Securities Technology Scholarship at Fudan University (the First Prize, top3%)
