@@ -28,7 +28,7 @@ My research interest includes neural machine translation and computer vision. I 
 - *2023.09*: &nbsp;🎉🎉 Started my exchange study at University of Toronto. 
 
 # 📝 Publications & Manuscripts
-<!--
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -42,8 +42,8 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
--->
+- MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
+- DiffTraces: Generative Execution Traces via Diffusion Model, *2024*
 - Implementing Soft-Decision Decoding Algorithms for Staircase Codes, **Outstanding Undergrad Thesis at Fudan University**
 
 # 🎖 Honors and Awards
@@ -52,7 +52,7 @@ My research interest includes neural machine translation and computer vision. I 
 - *2018* First Prize of National Olympiad in Informatics in Provinces 
 
 # 📖 Educations
-- *2020.09 - 2025.06 (expected)*, Fudan University, Major GPA: 3.81/4.0 (ranking 5/255 among cohort). 
+- *2020.09 - 2025.06 (expected)*, Fudan University, Major GPA: 3.81/4.0, ranked 5th out of 255 in my cohort.
 - *2023.09 - 2023.12*, University of Toronto, Major Grade: 98/100. 
 
 # 💬 Invited Talks
