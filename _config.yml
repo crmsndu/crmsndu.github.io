@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zheng Du"
-description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
+description              : "Welcome! Here, I share my research, projects, and more"
 repository               : "crmsndu/crmsndu.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,7 +21,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Lorem ipsum"
+  name             : "Zheng Du"
   avatar           : "images/personal_img.jpg"
   bio              : "Undergrad studying ECE at Fudan University"
   location         : "Shanghai, China"
