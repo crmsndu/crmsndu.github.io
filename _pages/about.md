@@ -28,7 +28,7 @@ My research interest includes neural machine translation and computer vision. I 
 - *2023.09*: &nbsp;🎉🎉 Started my exchange study at University of Toronto. 
 
 # 📝 Publications & Manuscripts
-
+<!--
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -42,7 +42,9 @@ My research interest includes neural machine translation and computer vision. I 
 </div>
 
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-- Implementing Soft-Decision Decoding Algorithms for Staircase Codes
+
+-->
+- Implementing Soft-Decision Decoding Algorithms for Staircase Codes, **Outstanding Undergrad Thesis at Fudan University**
 
 # 🎖 Honors and Awards
 - *2022-2023* Huatai Securities Technology Scholarship at Fudan University (the First Prize, top3%)
