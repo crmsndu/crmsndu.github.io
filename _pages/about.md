@@ -45,6 +45,7 @@ My research interest includes neural machine translation and computer vision. I 
 - MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
 
 -->
+- MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
 - DiffTraces: Generative Execution Traces via Diffusion Model, *2024*
 - Implementing Soft-Decision Decoding Algorithms for Staircase Codes, **Outstanding Undergrad Thesis at Fudan University**
 
@@ -57,10 +58,12 @@ My research interest includes neural machine translation and computer vision. I 
 - *2020.09 - 2025.06 (expected)*, Fudan University, Major GPA: 3.81/4.0, ranked 5th out of 255 in my cohort.
 - *2023.09 - 2023.12*, University of Toronto, Major Grade: 98/100. 
 
+<!--
 # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-  
+-->
+
 <!--
 # 💻 Internships
 - *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
