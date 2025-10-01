@@ -17,15 +17,16 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a fourth-year ECE undergraduate at Fudan University, currently working with a team at Gatech. Prior to this, I collaborated with researchers from UMN and UToronto. My research interests lie at the intersection of computer architecture/systems and machine learning, with a focus on accelerating machine learning workloads through a variety of approaches, including algorithmic optimization, hardware-software co-design, and distributed methods. I am particularly passionate about tackling real-world challenges in this space.
+I am a first-year CS PhD student at the Georgia Institute of Technology, advised by Prof. Tushar Krishna. I received my Bachelor of Engineering in Electrical Engineering at Fudan University. During my undergrad, I also worked closely with Prof. Frank Kschischang at the University of Toronto. My research interests lie at the intersection of computer architecture/systems and machine learning, with a focus on accelerating machine learning workloads through a variety of approaches, including algorithmic optimization, hardware-software co-design, and distributed methods. I am particularly passionate about tackling real-world challenges in this space.
 
 <!--
 My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 -->
 
 # 🔥 News
+- *2025.08*: &nbsp;🎉🎉 Started my PhD study at the Georgia Institute of Technology.
 - *2023.11*: &nbsp;🎉🎉 Awarded Huatai Securities Technology Scholarship at Fudan University. 
-- *2023.09*: &nbsp;🎉🎉 Started my exchange study at University of Toronto. 
+- *2023.09*: &nbsp;🎉🎉 Started my exchange study at the University of Toronto. 
 
 # 📝 Publications & Manuscripts
 <!--
@@ -45,8 +46,8 @@ My research interest includes neural machine translation and computer vision. I 
 - MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
 
 -->
-- MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
-- DiffTraces: Generative Execution Traces via Diffusion Model, *2024*
+- MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **Under Submission**
+- TraceCraft - Generating Synthetic Execution Traces for Collaborative Optimization, **Under Submission**
 - Implementing Soft-Decision Decoding Algorithms for Staircase Codes, **Outstanding Undergrad Thesis at Fudan University**
 
 # 🎖 Honors and Awards
@@ -55,8 +56,9 @@ My research interest includes neural machine translation and computer vision. I 
 - *2018* First Prize of National Olympiad in Informatics in Provinces 
 
 # 📖 Educations
-- *2020.09 - 2025.06 (expected)*, Fudan University, Major GPA: 3.81/4.0, ranked 5th out of 255 in my cohort.
-- *2023.09 - 2023.12*, University of Toronto, Major Grade: 98/100. 
+- *2025.08 - Present*, Georgia Institute of Technology
+- *2020.09 - 2025.06*, Fudan University
+- *2023.09 - 2023.12*, University of Toronto
 
 <!--
 # 💬 Invited Talks
