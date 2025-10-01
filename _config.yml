@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zheng Du"
   avatar           : "images/personal_img.jpg"
-  bio              : "Undergrad studying ECE at Fudan University"
-  location         : "Shanghai, China"
+  bio              : "CS PhD student at Gatech"
+  location         : "Atlanta, GA, USA"
   employer         :
   pubmed           : 
   googlescholar    :  # e.g., "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
