@@ -46,7 +46,12 @@ My research interest includes neural machine translation and computer vision. I 
 - MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **submitted to ASPLOS'25**
 
 -->
-- MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators, **Under Submission**
+(\* equal contribution. Full list on [Google Scholar](https://scholar.google.com/citations?user=6Xrttg4AAAAJ&hl=en).)
+
+- [Evolving Infra: Agent-Adaptive LLM Serving at Scale](https://arxiv.org/abs/2611.12304), Hao Kang\*, Weili Xu\*, Ziyang Li\*, **Zheng Du\***, Hanchen Li, Tian Xia, Song Bian, Tushar Krishna, Huizi Mao, Ion Stoica, Song Han, **arXiv 2026**
+- [Flint: Compiler Enabled Cluster-Free Design Space Exploration for Distributed ML](https://arxiv.org/abs/2604.17550), Jinsun Yoo, Meghan Cowan, **Zheng Du**, Changhai Man, Srinivas Sridharan, Tushar Krishna, **arXiv 2026**
+- [OckBench: Measuring the Efficiency of LLM Reasoning](https://arxiv.org/abs/2511.05722), **Zheng Du**, Hao Kang, Song Han, Tushar Krishna, Ligeng Zhu, **NeurIPS 2025 Workshop on Efficient Reasoning** (as *OckBench: Tokens are Not to Be Multiplied without Necessity*)
+- [MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators](https://arxiv.org/abs/2501.01951), Cheng Wan, Runkai Tao, **Zheng Du**, Yang Katie Zhao, Yingyan Celine Lin, **arXiv 2025**
 - TraceCraft - Generating Synthetic Execution Traces for Collaborative Optimization, **Under Submission**
 - Implementing Soft-Decision Decoding Algorithms for Staircase Codes, **Outstanding Undergrad Thesis at Fudan University**
 

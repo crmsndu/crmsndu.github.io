@@ -27,7 +27,7 @@ author:
   location         : "Atlanta, GA"
   employer         :
   pubmed           : 
-  googlescholar    :  # e.g., "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  googlescholar    : "https://scholar.google.com/citations?user=6Xrttg4AAAAJ&hl=en"
   email            : "zdu@gatech.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "crmsndu"
   google_plus      :
   keybase          :
   instagram        :
