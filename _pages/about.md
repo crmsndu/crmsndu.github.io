@@ -16,12 +16,12 @@ My research interests lie at the intersection of computer architecture/systems a
 ## 🔥 News {#news}
 
 {: .timeline}
-- *2026.11* 🎉🎉 New preprint on arXiv: [Evolving Infra: Agent-Adaptive LLM Serving at Scale](https://arxiv.org/abs/2611.12304).
-- *2026.04* 🎉🎉 New preprint on arXiv: [Flint: Compiler Enabled Cluster-Free Design Space Exploration for Distributed ML](https://arxiv.org/abs/2604.17550).
-- *2025.11* 🎉🎉 [OckBench: Measuring the Efficiency of LLM Reasoning](https://arxiv.org/abs/2511.05722) is out on arXiv, with a workshop version at the NeurIPS 2025 Workshop on Efficient Reasoning.
-- *2025.08* 🎉🎉 Started my PhD study at the Georgia Institute of Technology.
+- *2026.11* 🎉🎉 [Evolving Infra](https://inference-rsi.com/) is out: up to 4.1x speedup over NVIDIA Dynamo when serving agents on GB300.
+- *2026.04* [Flint](https://arxiv.org/abs/2604.17550) is out: explore distributed ML system designs at any cluster size, without ever running on a cluster.
+- *2025.11* 🎉🎉 [OckBench](https://ockbench.github.io/) is out now: check which models waste tokens and money unnecessarily.
+- *2025.08* Started my PhD study at the Georgia Institute of Technology.
 - *2023.11* 🎉🎉 Awarded Huatai Securities Technology Scholarship at Fudan University.
-- *2023.09* 🎉🎉 Started my exchange study at the University of Toronto.
+- *2023.09* Started my exchange study at the University of Toronto.
 
 ## 📝 Publications & Manuscripts {#publications}
 
