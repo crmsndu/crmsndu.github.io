@@ -39,7 +39,7 @@ My research interests lie at the intersection of computer architecture/systems a
 
 {% comment %} Logos live in images/logos/ (about 160px). Copy an <li> block to add a school. {% endcomment %}
 <ul class="edu-list">
-<li class="edu"><img class="edu__logo" src="{{ '/images/logos/georgia-tech.png' | relative_url }}" alt="Georgia Institute of Technology seal" width="48" height="48"><div class="edu__body"><div class="edu__school">Georgia Institute of Technology</div><div class="edu__degree">Ph.D. in Computer Science</div><div class="edu__date">2025.08 - Present</div></div></li>
+<li class="edu"><img class="edu__logo" src="{{ '/images/logos/georgia-tech.png' | relative_url }}" alt="Georgia Tech logo" width="48" height="48"><div class="edu__body"><div class="edu__school">Georgia Institute of Technology</div><div class="edu__degree">Ph.D. in Computer Science</div><div class="edu__date">2025.08 - Present</div></div></li>
 <li class="edu"><img class="edu__logo" src="{{ '/images/logos/fudan.png' | relative_url }}" alt="Fudan University logo" width="48" height="48"><div class="edu__body"><div class="edu__school">Fudan University</div><div class="edu__degree">B.Eng. in Electrical Engineering</div><div class="edu__date">2020.09 - 2025.06</div></div></li>
 <li class="edu"><img class="edu__logo" src="{{ '/images/logos/toronto.png' | relative_url }}" alt="University of Toronto coat of arms" width="48" height="48"><div class="edu__body"><div class="edu__school">University of Toronto</div><div class="edu__degree">Exchange student</div><div class="edu__date">2023.09 - 2023.12</div></div></li>
 </ul>
