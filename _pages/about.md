@@ -17,7 +17,6 @@ My research interests lie at the intersection of computer architecture/systems a
 
 {: .timeline}
 - *2026.11* 🎉🎉 [Evolving Infra](https://inference-rsi.com/) is out: up to 4.1x speedup over NVIDIA Dynamo when serving agents on GB300.
-- *2026.04* [Flint](https://arxiv.org/abs/2604.17550) is out: explore distributed ML system designs at any cluster size, without ever running on a cluster.
 - *2025.11* 🎉🎉 [OckBench](https://ockbench.github.io/) is out now: check which models waste tokens and money unnecessarily.
 - *2025.08* Started my PhD study at the Georgia Institute of Technology.
 - *2023.11* 🎉🎉 Awarded Huatai Securities Technology Scholarship at Fudan University.
