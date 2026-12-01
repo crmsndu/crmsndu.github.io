@@ -1,0 +1,64 @@
+# Publications shown on the homepage, in this order (newest first).
+#
+# To add a paper, copy an entry and edit it. Only `title` is required.
+#   authors : comma-separated. Your own name (author.name in _config.yml) is bolded
+#             automatically. Mark equal contribution with a trailing *.
+#   venue   : where it appeared, e.g. "arXiv preprint" or "NeurIPS 2025 Workshop on ..."
+#   year    : optional; leave it out when the venue already says it
+#   award   : optional, shown as a highlighted line (e.g. "Best Paper Award")
+#   note    : optional extra line
+#   links   : optional buttons; the first one is also used as the title link
+
+- title: "Evolving Infra: Agent-Adaptive LLM Serving at Scale"
+  authors: "Hao Kang*, Weili Xu*, Ziyang Li*, Zheng Du*, Hanchen Li, Tian Xia, Song Bian, Tushar Krishna, Huizi Mao, Ion Stoica, Song Han"
+  venue: "arXiv preprint"
+  year: 2026
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2611.12304"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2611.12304"
+    - name: "Website"
+      url: "https://inference-rsi.com/"
+    - name: "Code"
+      url: "https://github.com/mit-han-lab/EvolvingInfra"
+
+- title: "Flint: Compiler Enabled Cluster-Free Design Space Exploration for Distributed ML"
+  authors: "Jinsun Yoo, Meghan Cowan, Zheng Du, Changhai Man, Srinivas Sridharan, Tushar Krishna"
+  venue: "arXiv preprint"
+  year: 2026
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2604.17550"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2604.17550"
+
+- title: "OckBench: Measuring the Efficiency of LLM Reasoning"
+  authors: "Zheng Du, Hao Kang, Song Han, Tushar Krishna, Ligeng Zhu"
+  venue: "NeurIPS 2025 Workshop on Efficient Reasoning"
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2511.05722"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2511.05722"
+    - name: "Website"
+      url: "https://ockbench.github.io/"
+    - name: "Code"
+      url: "https://github.com/OckBench/OckBench"
+
+- title: "MixGCN: Scalable GCN Training by Mixture of Parallelism and Mixture of Accelerators"
+  authors: "Cheng Wan, Runkai Tao, Zheng Du, Yang Katie Zhao, Yingyan Celine Lin"
+  venue: "arXiv preprint"
+  year: 2025
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2501.01951"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2501.01951"
+
+- title: "TraceCraft - Generating Synthetic Execution Traces for Collaborative Optimization"
+  venue: "Under submission"
+
+- title: "Implementing Soft-Decision Decoding Algorithms for Staircase Codes"
+  venue: "Undergraduate thesis, Fudan University"
+  award: "Outstanding Undergraduate Thesis"

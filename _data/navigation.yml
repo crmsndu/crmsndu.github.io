@@ -1,22 +1,17 @@
-# main links links
+# Links in the top menu. Each url points at a section id on the homepage,
+# e.g. "## 🔥 News {#news}" in _pages/about.md  ->  "/#news".
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
   - title: "News"
-    url: "/#-news"
+    url: "/#news"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "/#publications"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "Honors"
+    url: "/#honors"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#education"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "Experience"
+    url: "/#experience"

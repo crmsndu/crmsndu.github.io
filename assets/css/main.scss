@@ -87,16 +87,6 @@
 
 }
 
-$scroll_offset : 2em;
-h1:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
-    margin-top: -$scroll_offset;
-}
-
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;
@@ -107,3 +97,6 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+// Site-specific styles (layout tweaks, publications, footer, dark mode)
+@import "custom";

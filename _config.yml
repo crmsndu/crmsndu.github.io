@@ -7,9 +7,19 @@
 
 # Site Settings
 title                    : "Zheng Du"
-description              : "Welcome! Here, I share my research, projects, and more"
+description              : "Welcome! Here, I share my research, projects, and more" # shown in the sidebar
+seo_description          : "Zheng Du is a CS PhD student at Georgia Tech working at the intersection of computer architecture, systems, and machine learning." # shown in search results and link previews
+url                      : "https://crmsndu.github.io"
+baseurl                  : ""
 repository               : "crmsndu/crmsndu.github.io"
+
+# Google Scholar citation counts (optional). Needs the "Get Citation Data" GitHub Action to be
+# enabled with a GOOGLE_SCHOLAR_ID secret so the google-scholar-stats branch exists; then set this to true.
+google_scholar_stats     : false
 google_scholar_stats_use_cdn : true
+
+# Set to true only if a page contains LaTeX math (loads MathJax).
+mathjax                  : false
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -22,9 +32,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zheng Du"
-  avatar           : "images/IMG_2769.JPG"
-  bio              : "CS PhD student at Gatech"
+  avatar           : "images/avatar.jpg" # 560px square crop of images/IMG_2769.JPG
+  bio              : "CS PhD student at Georgia Tech"
   location         : "Atlanta, GA"
+  affiliation      : "Georgia Institute of Technology" # used for search-engine structured data only
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=6Xrttg4AAAAJ&hl=en"
@@ -43,7 +54,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/zheng-du-217654284/"
+  linkedin         : "zheng-du-217654284" # profile handle only, i.e. the part after linkedin.com/in/
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : # e.g., "https://orcid.org/xxxx"
   pinterest        :
@@ -67,6 +78,8 @@ include:
 exclude:
   - docs
   - google_scholar_crawler
+  - run_server.sh
+  - README.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -136,7 +149,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/New_York # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

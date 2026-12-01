@@ -1,0 +1,33 @@
+{%- comment -%}
+  Renders _data/publications.yml. Kept free of blank lines and indentation on purpose so
+  that Markdown passes the HTML through untouched.
+{%- endcomment -%}
+{%- assign me = site.author.name -%}
+{%- assign me_star = me | append: "*" -%}
+{%- assign me_bold = "<strong>" | append: me | append: "</strong>" -%}
+{%- assign me_star_bold = "<strong>" | append: me | append: "*</strong>" -%}
+{%- assign has_equal = false -%}
+<ul class="pub-list">
+{%- for pub in site.data.publications %}
+{%- if pub.authors contains "*" %}{% assign has_equal = true %}{% endif %}
+<li class="pub">
+<div class="pub__title">{% if pub.links and pub.links.first.url %}<a href="{{ pub.links.first.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</div>
+{%- if pub.authors %}
+<div class="pub__authors">{{ pub.authors | escape | replace: me_star, "@@ME@@" | replace: me, me_bold | replace: "@@ME@@", me_star_bold }}</div>
+{%- endif %}
+{%- if pub.venue or pub.links %}
+<div class="pub__meta">
+{%- if pub.venue %}<span class="pub__venue">{{ pub.venue | escape }}{% if pub.year %}, {{ pub.year }}{% endif %}</span>{% endif %}
+{%- for link in pub.links %}<a class="pub__link" href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% endfor %}
+</div>
+{%- endif %}
+{%- if pub.award %}
+<div class="pub__award">{{ pub.award | escape }}</div>
+{%- endif %}
+{%- if pub.note %}
+<div class="pub__note">{{ pub.note | escape }}</div>
+{%- endif %}
+</li>
+{%- endfor %}
+</ul>
+<p class="pub-footnote">{% if has_equal %}* Equal contribution. {% endif %}{% if site.author.googlescholar %}Also on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.{% endif %}</p>

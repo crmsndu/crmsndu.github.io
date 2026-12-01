@@ -1,0 +1,532 @@
+/* ==========================================================================
+   SITE-SPECIFIC STYLES
+   Everything in this file sits on top of the AcadHomepage / Minimal Mistakes
+   theme. To restyle the site, this is the place to start.
+   ========================================================================== */
+
+$site-max-width: 1100px;
+$masthead-offset: 4.5rem; // space left above a section when jumping to it from the menu
+
+/*
+   Palette
+   Custom properties, so dark mode (bottom of this file) only swaps values.
+   ========================================================================== */
+
+:root {
+  --bg: #{$background-color};
+  --text: #3b4046;
+  --heading: #24282d;
+  --muted: #68707a;
+  --border: #e4e7eb;
+  --link: #{$link-color};
+  --link-hover: #{$link-color-hover};
+  --nav-link: #{$masthead-link-color};
+  --nav-link-hover: #{$masthead-link-color-hover};
+  --award: #8a6100;
+}
+
+/*
+   Base
+   ========================================================================== */
+
+html {
+  font-size: 16px;
+  background-color: var(--bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--heading);
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+::selection {
+  color: #fff;
+  background: $link-color;
+}
+
+/*
+   Layout
+   ========================================================================== */
+
+#main,
+.masthead__inner-wrap {
+  @include breakpoint($x-large) {
+    max-width: $site-max-width;
+  }
+}
+
+#main {
+  margin-top: 1.25em;
+  margin-bottom: 2em;
+
+  @include breakpoint($large) {
+    margin-top: 2em;
+  }
+}
+
+/* show the page straight away instead of fading it in after a delay */
+.masthead,
+#main {
+  -webkit-animation: none;
+          animation: none;
+}
+
+/*
+   Masthead
+   ========================================================================== */
+
+.masthead {
+  background-color: var(--bg);
+  border-bottom-color: var(--border);
+}
+
+.greedy-nav {
+  background: var(--bg);
+
+  a {
+    color: var(--nav-link);
+
+    &:hover {
+      color: var(--nav-link-hover);
+    }
+  }
+
+  button {
+    border-radius: $border-radius;
+  }
+
+  .hidden-links {
+    background: var(--bg);
+    border-color: var(--border);
+
+    &:after {
+      border-color: var(--bg) transparent;
+    }
+
+    &:before {
+      border-color: var(--border) transparent;
+    }
+
+    li {
+      border-bottom-color: var(--border);
+    }
+  }
+}
+
+.masthead__menu-home-item a {
+  color: var(--heading);
+}
+
+/*
+   Sidebar
+   ========================================================================== */
+
+.author__avatar img {
+  /* always a true circle, whatever the proportions of the photo */
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+
+  @include breakpoint($large) {
+    border-color: var(--border);
+  }
+}
+
+.sidebar .author__name {
+  line-height: 1.2;
+}
+
+.author__bio {
+  line-height: 1.4;
+}
+
+/* icon-only links on phones and tablets: small enough to sit on one row */
+.author__urls_sm {
+  padding: 0;
+  font-size: 1.35em;
+  white-space: nowrap;
+
+  a {
+    display: inline-block;
+    padding: 0.2em 0.1em;
+  }
+}
+
+.author__urls {
+  li {
+    margin-bottom: 0.25em;
+  }
+
+  /* the phone-size dropdown variant */
+  background: var(--bg);
+  border-color: var(--border);
+
+  @include breakpoint($large) {
+    background: transparent;
+  }
+}
+
+/*
+   Page content
+   ========================================================================== */
+
+.page__content {
+  p {
+    margin: 0 0 0.9em;
+  }
+
+  h2 {
+    margin: 1.8em 0 0.7em;
+    padding-bottom: 0.4em;
+    font-size: $type-size-3;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h1 {
+    border-bottom-color: var(--border);
+  }
+
+  a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+  }
+
+  /* targets of the top-menu links: stop below the sticky masthead */
+  h1[id],
+  h2[id],
+  h3[id] {
+    scroll-margin-top: $masthead-offset;
+  }
+
+  /* the theme pulls this anchor up with negative margins; with scroll-margin
+     that is no longer needed, and "/#about-me" simply lands at the very top */
+  #about-me {
+    margin-top: 0;
+    scroll-margin-top: 100vh;
+
+    &:before {
+      content: none;
+    }
+  }
+}
+
+/*
+   Dated lists (news, honors, education): "- *date* text" preceded by {: .timeline}
+   ========================================================================== */
+
+.timeline {
+  --date-col: 6em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin-bottom: 0.65em;
+  }
+
+  /* the date: on its own line on phones, in a left column from tablets up */
+  li > em:first-child {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9em;
+    font-style: normal;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @include breakpoint($small) {
+    li {
+      padding-left: var(--date-col);
+      text-indent: calc(-1 * var(--date-col));
+    }
+
+    li > em:first-child {
+      display: inline-block;
+      width: var(--date-col);
+      font-size: inherit;
+      text-indent: 0;
+    }
+  }
+}
+
+.timeline--wide {
+  --date-col: 10em;
+}
+
+/*
+   Education: school logo on the left, details on the right
+   ========================================================================== */
+
+.edu-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.edu {
+  display: flex;
+  align-items: center;
+  margin: 0 0 1em;
+}
+
+.edu__logo {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  margin-right: 1em;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.edu__school {
+  color: var(--heading);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.edu__degree {
+  line-height: 1.4;
+}
+
+.edu__date {
+  color: var(--muted);
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+/*
+   Publications (markup in _includes/publications.html, data in _data/publications.yml)
+   ========================================================================== */
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  margin: 0;
+  padding: 1em 0;
+  border-bottom: 1px solid var(--border);
+
+  &:first-child {
+    padding-top: 0.25em;
+  }
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.pub__title {
+  color: var(--heading);
+  font-weight: 600;
+  line-height: 1.35;
+
+  .page__content & a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__authors {
+  margin-top: 0.25em;
+  color: var(--muted);
+  font-size: 0.95em;
+  line-height: 1.5;
+
+  strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+}
+
+.pub__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em 0.5em;
+  margin-top: 0.4em;
+  font-size: 0.9em;
+}
+
+.pub__venue {
+  margin-right: 0.25em;
+  font-style: italic;
+}
+
+.pub__link {
+  /* plain bracketed text links, e.g. [arXiv] [PDF] */
+  &:before {
+    content: "[";
+  }
+
+  &:after {
+    content: "]";
+  }
+
+  .page__content & {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__award {
+  margin-top: 0.35em;
+  color: var(--award);
+  font-size: 0.9em;
+  font-weight: 600;
+
+  &:before {
+    content: "\1F3C6\00a0"; /* trophy */
+  }
+}
+
+.pub__note {
+  margin-top: 0.35em;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.page__content .pub-footnote {
+  margin-top: 0.5em;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+/*
+   Footer
+   ========================================================================== */
+
+.site-footer {
+  clear: both;
+  margin-top: 3em;
+  padding-top: 1em;
+  color: var(--muted);
+  font-size: 0.85em;
+  border-top: 1px solid var(--border);
+
+  p {
+    margin: 0 0 0.25em;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+/*
+   Accessibility and print
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media print {
+  .site-footer,
+  .author__urls_sm {
+    display: none;
+  }
+
+  .pub__link {
+    display: none;
+  }
+}
+
+/*
+   Dark mode (follows the visitor's system setting)
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181c;
+    --text: #cfd4da;
+    --heading: #eceef1;
+    --muted: #98a1ab;
+    --border: #2c3139;
+    --link: #8fb6f2;
+    --link-hover: #bcd4f8;
+    --nav-link: #a3abb5;
+    --nav-link-hover: #e3e6ea;
+    --award: #e2b64f;
+  }
+
+  ::selection {
+    color: #16181c;
+    background: #8fb6f2;
+  }
+
+  /* theme icons that are hard-coded black / near-black */
+  .social-icons .fa,
+  .social-icons .fa-github,
+  .social-icons .fa-github-alt,
+  .social-icons .fa-github-square {
+    color: var(--text);
+  }
+
+  .greedy-nav button {
+    background-color: #3a414b;
+  }
+
+  /* the navy logos need a light backing to stay readable */
+  .edu__logo {
+    padding: 4px;
+    background: #fff;
+    border-radius: 8px;
+  }
+
+  .greedy-nav .hidden-links a:hover {
+    color: var(--nav-link-hover);
+    background: #232830;
+  }
+
+  .greedy-nav .visible-links a:before {
+    background: #4a525d;
+  }
+
+  .author__urls {
+    &:before {
+      border-color: var(--border) transparent;
+    }
+
+    &:after {
+      border-color: var(--bg) transparent;
+    }
+  }
+
+  .author__avatar img {
+    @include breakpoint($large) {
+      border-color: var(--border);
+    }
+  }
+}
